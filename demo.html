@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>文献选择单 · citation-Endnote-skill</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#172e36;font:15px/1.65 "Microsoft YaHei",system-ui,sans-serif}button,textarea,input{font:inherit}button{cursor:pointer;border-radius:7px;border:1px solid #c5d6d7;background:white;color:#274750;padding:7px 14px}button:hover{border-color:#168279}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #df992b}header{background:#123641;color:#faffff;border-top:5px solid #2bb69f}main,header section{max-width:1210px;margin:auto;padding:25px 34px}header section{padding-top:28px;padding-bottom:30px}.top{display:flex;justify-content:space-between;gap:8px;align-items:center}.brand{color:#8adfcf;font-weight:bold;font-size:15px;letter-spacing:.05em}h1,h2,h3,p{margin:0}h1{font-size:32px;letter-spacing:.03em;margin:10px 0 5px}header p{color:#cfe1e5}#demo{background:#ffe8b4;color:#704b0a;font-size:13px;border-radius:4px;padding:3px 10px}main{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:22px;align-items:start}article,aside{border:1px solid #d7e3e4;background:white;border-radius:12px;padding:21px;box-shadow:0 3px 9px #12364106;overflow-wrap:anywhere}article{margin-bottom:20px}aside{position:sticky;top:14px}h2{font-size:19px}h3{font-size:17px}.id{color:#007366;font-weight:700;font-variant-numeric:tabular-nums}small,.sub,.muted{color:#576d76;font-size:13px}.pos{font-size:14px;color:#516971;font-weight:500;margin-left:10px}.status{font-size:13px;color:#42606b;background:#ecf1f3;border-radius:5px;padding:3px 9px;white-space:nowrap}blockquote{font-size:18px;font-weight:600;line-height:1.65;border-left:3px solid #118674;margin:15px 0;padding:10px 14px;background:#f0f7f6}label{display:flex;gap:11px;border:1px solid #dbe5e6;border-radius:9px;padding:14px;margin-top:11px;cursor:pointer}label:hover:not(.off){border-color:#61afa4}label:has(:checked){border-color:#058274;background:#f0faf6}label.off{background:#f7f9fa;cursor:default}input[type=checkbox]{width:18px;height:18px;flex:none;accent-color:#05766a;margin:4px 0 0}.tag{font-size:12px;font-weight:600;padding:3px 7px;margin-left:9px;border-radius:4px;color:#126557;background:#dcf4e9}.limited{background:#ffefcf;color:#795716}.blocked{background:#e3e9ed;color:#52636d}.cite{font-weight:600;display:block;margin:4px 0 3px}.desc{font-size:14px;display:block;margin:6px 0 0}.dim{font-size:13px;color:#566a74;display:block}.warn{color:#805222;font-size:13px;display:block;margin-top:5px}.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.controls button{font-size:14px}.controls button[aria-pressed=true],.main{background:#066b61;color:white;border-color:#066b61}.main:hover{background:#03574e}progress{width:100%;height:10px;accent-color:#138372}#summary{margin:14px 0;font-size:14px}.row{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #e0e8e9}.actions{display:grid;gap:9px;margin:13px 0}.actions button{width:100%}textarea{font-size:13px;padding:8px;resize:vertical;min-height:85px;width:100%;border-radius:6px;border:1px solid #cedbdd;color:#183c47;background:#f9fbfb}.hint{font-size:13px;color:#546975;line-height:1.7;margin-top:9px}#message{font-size:13px;font-weight:bold;color:#00665e;margin-top:6px}#meta{font-size:13px;margin-top:13px;color:#a8c8cd}.banner{color:#80521c;margin-bottom:12px;font-size:13px}#count{font-size:13px;color:#42606b}strong{color:#185760}@media(max-width:860px){main{display:flex;flex-direction:column;gap:0}aside{position:static;width:100%;order:2}main,header section{padding:17px}article,aside{padding:15px}h1{font-size:26px}blockquote{font-size:16px}.brand{font-size:13px}.pos{display:block;margin:2px 0}.top{flex-wrap:wrap}#items{width:100%}.controls button{padding:6px 11px}}
+</style>
+</head>
+<body>
+<header><section><div class="top"><div class="brand">citation-Endnote-skill</div><span id="demo" hidden>示例稿 · 文献与数据均为虚构</span></div>
+<h1>逐句选择参考文献</h1><p>同一句可以勾选多篇。证据不合适时，可跳过或换一批。未选择的原句保持不变。</p><div id="meta"></div></section></header>
+<main><div id="items"></div>
+<aside><div class="top"><h2>我的选择</h2><span id="count"></span></div><progress id="bar" max="1" value="0"></progress>
+<div id="summary"></div><h3>返回选择结果</h3><p class="hint">复制下方内容发回原对话，或下载选择文件后将它附在回复中。只会处理明确选中的位置。</p>
+<textarea aria-label="选择结果" id="result" readonly></textarea><div class="actions"><button class="main" id="copy" disabled>复制选择结果</button><button id="save" disabled>下载选择文件 · JSON</button></div>
+<div id="message" role="status" aria-live="polite"></div><p class="hint">本页离线运行，勾选不会修改 Word 或文献库。关闭或刷新前请保存选择。</p></aside></main>
+<script id="data" type="application/json">{"document": "水环境研究示例稿.docx", "version": "演示稿 V1", "demo": true, "style": "沿用原稿样式", "library": "虚构示例库", "doc_hash": "demo", "references": {"R001": {"id": "R001", "citation": "林甲等（2025）·《不同水化学条件下两种滤料的去除性能比较》", "identifier": "虚构示例 A · 无 DOI"}, "R002": {"id": "R002", "citation": "周乙等（2024）·《碱性水样中滤料甲和乙的平行对照研究》", "identifier": "虚构示例 B · 无 DOI"}, "R003": {"id": "R003", "citation": "吴丙等（2023）·《水体磷控制技术与影响因素综述》", "identifier": "虚构示例 C · 无 DOI"}, "R004": {"id": "R004", "citation": "孙丁等（2025）·《柱实验中滤料的长期运行表现》", "identifier": "虚构示例 D · 无 DOI"}, "R005": {"id": "R005", "citation": "赵戊等（2022）·《滤料表面化学与磷迁移》", "identifier": "虚构示例 E · 无 DOI"}, "R006": {"id": "R006", "citation": "钱己等（2026）·《滤料界面性质对磷吸附的作用》", "identifier": "虚构示例 F · 无 DOI"}}, "claims": [{"id": "C001", "anchor": "第 1.2 节 · 第 2 段末句", "sentence": "在碱性条件下，滤料甲的除磷率高于滤料乙。", "existing": [], "candidates": [{"ref": "R001", "support": "直接支撑", "access": "全文", "location": "结果 3.1 · 图 2b", "finding": "同一初始浓度下，碱性组中甲的除磷率高于乙。", "boundary": "仅有短期批次对照，不能判断长期持效。", "target": "在碱性条件下，滤料甲的除磷率高于滤料乙。", "blocked": ""}, {"ref": "R002", "support": "直接支撑", "access": "全文", "location": "结果 2.3 · 表 3", "finding": "在两种碱性水样中独立重复了甲、乙的比较。", "boundary": "仅适用于文中给定的水质范围。", "target": "在碱性条件下，滤料甲的除磷率高于滤料乙。", "blocked": ""}, {"ref": "R003", "support": "背景支撑", "access": "仅摘要", "location": "摘要 · 第 2 句", "finding": "综述讨论了 pH 对多种材料的影响。", "boundary": "没有甲、乙的直接比较，只建议用于背景段。", "target": "在碱性条件下，滤料甲的除磷率高于滤料乙。", "blocked": "请先标明可支撑的原句片段"}]}, {"id": "C002", "anchor": "第 3.3 节 · 第 1 段第 2 句", "sentence": "柱实验中，滤料甲的出水磷浓度较低，可能与表面电荷有关。", "existing": ["R005"], "candidates": [{"ref": "R004", "support": "部分支撑", "target": "柱实验中，滤料甲的出水磷浓度较低", "access": "全文", "location": "结果 4.2 · 图 6a", "finding": "连续监测显示甲组的出水磷浓度较低。", "boundary": "未测定表面电荷，只能引在前半句。", "blocked": ""}, {"ref": "R005", "support": "背景支撑", "target": "可能与表面电荷有关", "access": "全文", "location": "讨论 3.4", "finding": "讨论了表面电荷与磷迁移的关联。", "boundary": "已有引文，保留原记录。", "blocked": "此处已有引文"}]}, {"id": "C003", "anchor": "第 4.1 节 · 第 1 段第 1 句", "sentence": "滤料甲的性能优势完全由表面电荷变化造成。", "existing": [], "candidates": [{"ref": "R005", "support": "不支持", "access": "全文", "location": "讨论 3.4", "finding": "观察到相关关系，未单独改变表面电荷。", "boundary": "无法排除比表面积和孔隙结构差异。", "target": "滤料甲的性能优势完全由表面电荷变化造成。", "blocked": "证据不足，暂不插入"}, {"ref": "R006", "support": "待核验", "access": "仅题录", "location": "机理证据待核验", "finding": "题录无法确认是否有独立机制对照。", "boundary": "须先核查试验设计与结果。", "target": "滤料甲的性能优势完全由表面电荷变化造成。", "blocked": "证据不足，暂不插入"}]}], "batch": "b461ae7cdfe260d7a1a5cbde9dab81d44783dd904cee409e0fa76c85a5ccd3cb"}</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent), choices={}, controls={};
+const el=(node,tag,text='',css='')=>{const x=document.createElement(tag);x.className=css;x.textContent=text;node.append(x);return x};
+$('meta').textContent=[data.document,data.version,data.library,data.style].join('   ·   ');
+$('demo').hidden=!data.demo;
+function labelFor(value){return Array.isArray(value)?value.join('、'):value==='skip'?'跳过':value==='search'?'换一批':'待选'}
+function render(){
+ let done=0,total=0,lines=[];$('summary').replaceChildren();$('message').textContent='';
+ for(const c of data.claims){
+  const val=choices[c.id],text=labelFor(val),ui=controls[c.id];
+  if(val){done++;lines.push(c.id+' '+(Array.isArray(val)?'选 ':'')+text)}
+  if(Array.isArray(val))total+=val.length;
+  ui.badge.textContent=text;ui.badge.style.whiteSpace='normal';
+  for(const box of ui.boxes)box.checked=Array.isArray(val)&&val.includes(box.value);
+  for(const b of ui.buttons)b.setAttribute('aria-pressed',String(b.value===val));
+  const row=el($('summary'),'div','','row'); el(row,'span',c.id,'id');el(row,'span',text);
+ }
+ $('count').textContent=done+' / '+data.claims.length+' 处已处理';$('bar').max=data.claims.length;$('bar').value=done;
+ el($('summary'),'p','已选 '+total+' 篇次，待选 '+(data.claims.length-done)+' 处','hint');
+ $('result').value=done?[(data.demo?'【仅供演示，禁止插入】':'文献选择单')+' 批次 '+data.batch.slice(0,12),...lines].join('\n'):'';
+ $('copy').disabled=$('save').disabled=!done;
+}
+for(const c of data.claims){
+ const root=el($('items'),'article'),top=el(root,'div','','top'),title=el(top,'h3');
+ el(title,'span',c.id,'id');el(title,'span',c.anchor,'pos');
+ const ui=controls[c.id]={boxes:[],buttons:[],badge:el(top,'span','待选','status')};
+ el(root,'blockquote',c.sentence);
+ for(const r of c.existing)el(root,'p','已引用并保留  ·  '+r+'  '+data.references[r].citation,'banner');
+ if(!c.candidates.some(x=>!x.blocked))el(root,'p','暂无可以直接选用的文献。可换一批，或在对话中指定其他篇目。','banner');
+ for(const a of c.candidates){
+  const r=data.references[a.ref],card=el(root,'label','',a.blocked?'off':''),box=el(card,'input');box.type='checkbox';box.value=a.ref;box.disabled=!!a.blocked;box.id=c.id+'-'+a.ref;
+  const body=el(card,'span');el(body,'span',a.ref,'id');el(body,'span',a.support,'tag '+(a.blocked?'blocked':a.support==='直接支撑'?'':'limited'));
+  el(body,'span',r.citation,'cite');el(body,'span',r.identifier,'dim');el(body,'span',a.access+'  ·  '+a.location,'dim');
+  el(body,'span',a.finding,'desc');el(body,'span','证据边界　'+a.boundary,'dim');
+  if(a.target!==c.sentence)el(body,'span','拟引用片段　'+a.target,'desc');
+  if(a.blocked)el(body,'span',a.blocked,'warn');
+  ui.boxes.push(box);box.onchange=()=>{const arr=ui.boxes.filter(b=>b.checked&&!b.disabled).map(b=>b.value);if(arr.length)choices[c.id]=arr;else delete choices[c.id];render()};
+ }
+ const buttons=el(root,'div','','controls');
+ for(const [v,caption] of [['skip','跳过此句'],['search','换一批'],['clear','清空选择']]){
+  const b=el(buttons,'button',caption);b.value=v;b.onclick=()=>{if(v==='clear')delete choices[c.id];else choices[c.id]=v;render()};ui.buttons.push(b)
+ }
+}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('result').value);$('message').textContent='已复制，请粘贴回原对话。'}catch(e){$('result').focus();$('result').select();$('message').textContent='已选中文本，请手动复制。'}};
+$('save').onclick=()=>{const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify({batch:data.batch,choices},null,2)],{type:'application/json'}));a.href=url;a.download=(data.demo?'demo-':'')+'choices-'+data.batch.slice(0,12)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1200);$('message').textContent='请将下载的 JSON 文件发回原对话。'};
+render();
+</script></body></html>

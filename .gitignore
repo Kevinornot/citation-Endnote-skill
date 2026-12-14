@@ -1,0 +1,15 @@
+# Default-deny local manuscripts, private citation pools, exports and results.
+*
+!*/
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SKILL.md
+!/workflow.png
+!/demo.html
+!/agents/openai.yaml
+!/assets/picker.html
+!/references/demo.json
+!/references/workflow.md
+!/scripts/citation_picker.py
+!/tests/test_picker.py
