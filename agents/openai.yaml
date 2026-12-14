@@ -1,0 +1,4 @@
+interface:
+  display_name: "citation-Endnote-skill"
+  short_description: "逐句核对文献证据，由使用者选择篇目，再通过 Word 的 EndNote 插件插入并复核引文"
+  default_prompt: "用 $citation-endnote-skill 为稿件匹配候选文献，先让我逐句选好篇目，再用 EndNote 插入并核验动态引文。"
