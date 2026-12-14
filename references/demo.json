@@ -1,0 +1,123 @@
+{
+  "demo": true,
+  "document": "水环境研究示例稿.docx",
+  "version": "演示稿 V1",
+  "style": "沿用原稿样式",
+  "library": "虚构示例库",
+  "references": [
+    {
+      "id": "R001",
+      "citation": "林甲等（2025）·《不同水化学条件下两种滤料的去除性能比较》",
+      "identifier": "虚构示例 A · 无 DOI"
+    },
+    {
+      "id": "R002",
+      "citation": "周乙等（2024）·《碱性水样中滤料甲和乙的平行对照研究》",
+      "identifier": "虚构示例 B · 无 DOI"
+    },
+    {
+      "id": "R003",
+      "citation": "吴丙等（2023）·《水体磷控制技术与影响因素综述》",
+      "identifier": "虚构示例 C · 无 DOI"
+    },
+    {
+      "id": "R004",
+      "citation": "孙丁等（2025）·《柱实验中滤料的长期运行表现》",
+      "identifier": "虚构示例 D · 无 DOI"
+    },
+    {
+      "id": "R005",
+      "citation": "赵戊等（2022）·《滤料表面化学与磷迁移》",
+      "identifier": "虚构示例 E · 无 DOI"
+    },
+    {
+      "id": "R006",
+      "citation": "钱己等（2026）·《滤料界面性质对磷吸附的作用》",
+      "identifier": "虚构示例 F · 无 DOI"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "anchor": "第 1.2 节 · 第 2 段末句",
+      "sentence": "在碱性条件下，滤料甲的除磷率高于滤料乙。",
+      "candidates": [
+        {
+          "ref": "R001",
+          "support": "直接支撑",
+          "access": "全文",
+          "location": "结果 3.1 · 图 2b",
+          "finding": "同一初始浓度下，碱性组中甲的除磷率高于乙。",
+          "boundary": "仅有短期批次对照，不能判断长期持效。"
+        },
+        {
+          "ref": "R002",
+          "support": "直接支撑",
+          "access": "全文",
+          "location": "结果 2.3 · 表 3",
+          "finding": "在两种碱性水样中独立重复了甲、乙的比较。",
+          "boundary": "仅适用于文中给定的水质范围。"
+        },
+        {
+          "ref": "R003",
+          "support": "背景支撑",
+          "access": "仅摘要",
+          "location": "摘要 · 第 2 句",
+          "finding": "综述讨论了 pH 对多种材料的影响。",
+          "boundary": "没有甲、乙的直接比较，只建议用于背景段。"
+        }
+      ]
+    },
+    {
+      "id": "C002",
+      "anchor": "第 3.3 节 · 第 1 段第 2 句",
+      "sentence": "柱实验中，滤料甲的出水磷浓度较低，可能与表面电荷有关。",
+      "existing": [
+        "R005"
+      ],
+      "candidates": [
+        {
+          "ref": "R004",
+          "support": "部分支撑",
+          "target": "柱实验中，滤料甲的出水磷浓度较低",
+          "access": "全文",
+          "location": "结果 4.2 · 图 6a",
+          "finding": "连续监测显示甲组的出水磷浓度较低。",
+          "boundary": "未测定表面电荷，只能引在前半句。"
+        },
+        {
+          "ref": "R005",
+          "support": "背景支撑",
+          "target": "可能与表面电荷有关",
+          "access": "全文",
+          "location": "讨论 3.4",
+          "finding": "讨论了表面电荷与磷迁移的关联。",
+          "boundary": "已有引文，保留原记录。"
+        }
+      ]
+    },
+    {
+      "id": "C003",
+      "anchor": "第 4.1 节 · 第 1 段第 1 句",
+      "sentence": "滤料甲的性能优势完全由表面电荷变化造成。",
+      "candidates": [
+        {
+          "ref": "R005",
+          "support": "不支持",
+          "access": "全文",
+          "location": "讨论 3.4",
+          "finding": "观察到相关关系，未单独改变表面电荷。",
+          "boundary": "无法排除比表面积和孔隙结构差异。"
+        },
+        {
+          "ref": "R006",
+          "support": "待核验",
+          "access": "仅题录",
+          "location": "机理证据待核验",
+          "finding": "题录无法确认是否有独立机制对照。",
+          "boundary": "须先核查试验设计与结果。"
+        }
+      ]
+    }
+  ]
+}
