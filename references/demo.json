@@ -1,77 +1,163 @@
 {
   "demo": true,
-  "document": "水环境研究示例稿.docx",
-  "version": "演示稿 V1",
-  "style": "沿用原稿样式",
-  "library": "虚构示例库",
+  "document": "湖泊沉积物磷与蓝藻水华",
+  "version": "2026-12-20",
+  "style": "仅供选文练习",
+  "library": "6 篇公开论文",
   "references": [
     {
       "id": "R001",
-      "citation": "林甲等（2025）·《不同水化学条件下两种滤料的去除性能比较》",
-      "identifier": "虚构示例 A · 无 DOI"
+      "identifier": "10.3390/w13152112",
+      "title": "Effects of Sediments Phosphorus Inactivation on the Life Strategies of Myriophyllum spicatum: Implications for Lake Restoration",
+      "authors": [
+        "Zhenmei Lin",
+        "Chen Zhong",
+        "Guolong Yu",
+        "Yishu Fu",
+        "Baohua Guan",
+        "Zhengwen Liu",
+        "Jinlei Yu"
+      ],
+      "year": 2021,
+      "journal": "Water",
+      "volume": "13",
+      "issue": "15",
+      "pages": "2112",
+      "full_text": "https://www.mdpi.com/2073-4441/13/15/2112",
+      "verified_on": "2026-12-20",
+      "demo_only": true
     },
     {
       "id": "R002",
-      "citation": "周乙等（2024）·《碱性水样中滤料甲和乙的平行对照研究》",
-      "identifier": "虚构示例 B · 无 DOI"
+      "identifier": "10.3390/w16050641",
+      "title": "Effect of Combined Application of Lanthanum-Based Capping Material and Biochemical Oxidant on Control of Internal Phosphorus",
+      "authors": [
+        "Yvlu Liu",
+        "Bing Geng",
+        "Guoyi Wu",
+        "Jingyi Si",
+        "Yi Liu",
+        "Dongliang Ning",
+        "Juan Lin"
+      ],
+      "year": 2024,
+      "journal": "Water",
+      "volume": "16",
+      "issue": "5",
+      "pages": "641",
+      "full_text": "https://www.mdpi.com/2073-4441/16/5/641",
+      "verified_on": "2026-12-20",
+      "demo_only": true
     },
     {
       "id": "R003",
-      "citation": "吴丙等（2023）·《水体磷控制技术与影响因素综述》",
-      "identifier": "虚构示例 C · 无 DOI"
+      "identifier": "10.1371/journal.pone.0042444",
+      "title": "Interannual Variability of Cyanobacterial Blooms in Lake Erie",
+      "authors": [
+        "Richard P. Stumpf",
+        "Timothy T. Wynne",
+        "David B. Baker",
+        "Gary L. Fahnenstiel"
+      ],
+      "year": 2012,
+      "journal": "PLOS ONE",
+      "volume": "7",
+      "issue": "8",
+      "pages": "e42444",
+      "full_text": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0042444",
+      "verified_on": "2026-12-20",
+      "demo_only": true
     },
     {
       "id": "R004",
-      "citation": "孙丁等（2025）·《柱实验中滤料的长期运行表现》",
-      "identifier": "虚构示例 D · 无 DOI"
+      "identifier": "10.3791/51617",
+      "title": "Laboratory-determined Phosphorus Flux from Lake Sediments as a Measure of Internal Phosphorus Loading",
+      "authors": [
+        "Mary E. Ogdahl",
+        "Alan D. Steinman",
+        "Maggie E. Weinert"
+      ],
+      "year": 2014,
+      "journal": "Journal of Visualized Experiments",
+      "issue": "85",
+      "pages": "e51617",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4143148/",
+      "verified_on": "2026-12-20",
+      "demo_only": true
     },
     {
       "id": "R005",
-      "citation": "赵戊等（2022）·《滤料表面化学与磷迁移》",
-      "identifier": "虚构示例 E · 无 DOI"
+      "identifier": "10.1016/j.wroa.2021.100095",
+      "title": "The efficacy of Phoslock® in reducing internal phosphate loading varies with bottom water oxygenation",
+      "authors": [
+        "Mary A. Zeller",
+        "Marc J. Alperin"
+      ],
+      "year": 2021,
+      "journal": "Water Research X",
+      "volume": "11",
+      "pages": "100095",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7974025/",
+      "verified_on": "2026-12-20",
+      "demo_only": true
     },
     {
       "id": "R006",
-      "citation": "钱己等（2026）·《滤料界面性质对磷吸附的作用》",
-      "identifier": "虚构示例 F · 无 DOI"
+      "identifier": "10.3390/toxins7051649",
+      "title": "Spatial and Temporal Patterns in the Seasonal Distribution of Toxic Cyanobacteria in Western Lake Erie from 2002–2014",
+      "authors": [
+        "Timothy T. Wynne",
+        "Richard P. Stumpf"
+      ],
+      "year": 2015,
+      "journal": "Toxins",
+      "volume": "7",
+      "issue": "5",
+      "pages": "1649–1663",
+      "full_text": "https://www.mdpi.com/2072-6651/7/5/1649",
+      "verified_on": "2026-12-20",
+      "demo_only": true
     }
   ],
   "claims": [
     {
       "id": "C001",
-      "anchor": "第 1.2 节 · 第 2 段末句",
-      "sentence": "在碱性条件下，滤料甲的除磷率高于滤料乙。",
+      "anchor": "沉积物磷形态",
+      "sentence": "湖泊沉积物培养实验表明，投加镧改性膨润土可降低表层沉积物中氧化还原敏感态磷（BD-P）的含量。",
       "candidates": [
         {
           "ref": "R001",
           "support": "直接支撑",
           "access": "全文",
-          "location": "结果 3.1 · 图 2b",
-          "finding": "同一初始浓度下，碱性组中甲的除磷率高于乙。",
-          "boundary": "仅有短期批次对照，不能判断长期持效。"
+          "location": "第 2.2、2.3、3.1 节，图 1",
+          "finding": "将镧改性膨润土与明湖沉积物混匀并种植穗花狐尾藻。培养 28 天后，处理组表层 0–5 cm 的 BD-P 含量显著低于对照组。",
+          "boundary": "研究只比较了培养期内的表层沉积物，不能据此判断长期效果。",
+          "reviewed_on": "2026-12-20"
         },
         {
           "ref": "R002",
           "support": "直接支撑",
           "access": "全文",
-          "location": "结果 2.3 · 表 3",
-          "finding": "在两种碱性水样中独立重复了甲、乙的比较。",
-          "boundary": "仅适用于文中给定的水质范围。"
+          "location": "第 2.1、2.2、3.5 节，图 5",
+          "finding": "在巢湖南淝河河口采集的沉积物柱中，单独投加镧改性膨润土后，第 8、30 和 60 天表层 0–20 mm 的 BD-P 含量均有所降低。",
+          "boundary": "20–100 mm 深处的 BD-P 略有增加，结论应限定在表层。",
+          "reviewed_on": "2026-12-20"
         },
         {
-          "ref": "R003",
-          "support": "背景支撑",
-          "access": "仅摘要",
-          "location": "摘要 · 第 2 句",
-          "finding": "综述讨论了 pH 对多种材料的影响。",
-          "boundary": "没有甲、乙的直接比较，只建议用于背景段。"
+          "ref": "R005",
+          "support": "不支持",
+          "access": "全文",
+          "location": "讨论，图 6",
+          "finding": "作者比较了有氧和无氧条件下沉积物向上覆水释放磷酸盐的通量。",
+          "boundary": "磷酸盐释放通量和沉积物中 BD-P 的含量是不同指标。图 6 不能证明 BD-P 含量下降。",
+          "reviewed_on": "2026-12-20"
         }
       ]
     },
     {
       "id": "C002",
-      "anchor": "第 3.3 节 · 第 1 段第 2 句",
-      "sentence": "柱实验中，滤料甲的出水磷浓度较低，可能与表面电荷有关。",
+      "anchor": "沉积物释磷通量",
+      "sentence": "在 Mona Lake 的沉积物柱实验中，无氧组的最大表观总磷通量均值高于有氧组，而在 Jordan Lake 的无氧沉积物柱实验中，投加镧改性膨润土降低了磷酸盐释放通量。",
       "existing": [
         "R005"
       ],
@@ -79,43 +165,49 @@
         {
           "ref": "R004",
           "support": "部分支撑",
-          "target": "柱实验中，滤料甲的出水磷浓度较低",
+          "target": "在 Mona Lake 的沉积物柱实验中，无氧组的最大表观总磷通量均值高于有氧组",
           "access": "全文",
-          "location": "结果 4.2 · 图 6a",
-          "finding": "连续监测显示甲组的出水磷浓度较低。",
-          "boundary": "未测定表面电荷，只能引在前半句。"
+          "location": "Representative Results，图 1、表 1",
+          "finding": "表 1 列出 4 个采样点春、夏、秋三季的结果。各采样点在每个季节的无氧组均值均高于有氧组。",
+          "boundary": "这里测的是总磷通量。该表没有比较镧改性膨润土处理前后的磷酸盐通量。",
+          "reviewed_on": "2026-12-20"
         },
         {
           "ref": "R005",
-          "support": "背景支撑",
-          "target": "可能与表面电荷有关",
+          "support": "部分支撑",
+          "target": "在 Jordan Lake 的无氧沉积物柱实验中，投加镧改性膨润土降低了磷酸盐释放通量",
           "access": "全文",
-          "location": "讨论 3.4",
-          "finding": "讨论了表面电荷与磷迁移的关联。",
-          "boundary": "已有引文，保留原记录。"
+          "location": "讨论，图 6",
+          "finding": "在无氧条件下，投加镧改性膨润土的沉积物柱释放的磷酸盐通量低于未处理对照。",
+          "boundary": "有氧条件下两组通量差异不显著。该研究不能代替 Mona Lake 的总磷数据。",
+          "reviewed_on": "2026-12-20"
         }
       ]
     },
     {
       "id": "C003",
-      "anchor": "第 4.1 节 · 第 1 段第 1 句",
-      "sentence": "滤料甲的性能优势完全由表面电荷变化造成。",
+      "anchor": "蓝藻水华的年际差异与季节变化",
+      "sentence": "伊利湖西部蓝藻水华的强度与 Maumee 河 3—6 月的累计总磷负荷相关，水华面积和生物量的多年平均值在 8 月底至 9 月中旬达到峰值。",
       "candidates": [
         {
-          "ref": "R005",
-          "support": "不支持",
+          "ref": "R003",
+          "support": "部分支撑",
+          "target": "伊利湖西部蓝藻水华的强度与 Maumee 河 3—6 月的累计总磷负荷相关",
           "access": "全文",
-          "location": "讨论 3.4",
-          "finding": "观察到相关关系，未单独改变表面电荷。",
-          "boundary": "无法排除比表面积和孔隙结构差异。"
+          "location": "Results，表 3、图 5B",
+          "finding": "作者将 2002—2011 年卫星观测得到的水华强度与同期各年 3—6 月的河流总磷负荷进行比较。",
+          "boundary": "图 5B 的回归线仅针对发生水华的年份。相关性不能证明磷负荷是唯一影响因素。",
+          "reviewed_on": "2026-12-20"
         },
         {
           "ref": "R006",
-          "support": "待核验",
-          "access": "仅题录",
-          "location": "机理证据待核验",
-          "finding": "题录无法确认是否有独立机制对照。",
-          "boundary": "须先核查试验设计与结果。"
+          "support": "部分支撑",
+          "target": "水华面积和生物量的多年平均值在 8 月底至 9 月中旬达到峰值",
+          "access": "全文",
+          "location": "第 2 节，图 3、图 4 及相邻正文",
+          "finding": "研究者汇总 2002—2014 年的卫星观测，发现伊利湖西部水华面积和生物量的平均峰值出现在 8 月 30 日至 9 月 18 日之间。",
+          "boundary": "多年平均值不能用于推定某一年的具体峰值日期。",
+          "reviewed_on": "2026-12-20"
         }
       ]
     }
