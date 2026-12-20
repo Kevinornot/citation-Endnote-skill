@@ -7,23 +7,32 @@
 <title>文献选择单 · citation-Endnote-skill</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#172e36;font:15px/1.65 "Microsoft YaHei",system-ui,sans-serif}button,textarea,input{font:inherit}button{cursor:pointer;border-radius:7px;border:1px solid #c5d6d7;background:white;color:#274750;padding:7px 14px}button:hover{border-color:#168279}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #df992b}header{background:#123641;color:#faffff;border-top:5px solid #2bb69f}main,header section{max-width:1210px;margin:auto;padding:25px 34px}header section{padding-top:28px;padding-bottom:30px}.top{display:flex;justify-content:space-between;gap:8px;align-items:center}.brand{color:#8adfcf;font-weight:bold;font-size:15px;letter-spacing:.05em}h1,h2,h3,p{margin:0}h1{font-size:32px;letter-spacing:.03em;margin:10px 0 5px}header p{color:#cfe1e5}#demo{background:#ffe8b4;color:#704b0a;font-size:13px;border-radius:4px;padding:3px 10px}main{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:22px;align-items:start}article,aside{border:1px solid #d7e3e4;background:white;border-radius:12px;padding:21px;box-shadow:0 3px 9px #12364106;overflow-wrap:anywhere}article{margin-bottom:20px}aside{position:sticky;top:14px}h2{font-size:19px}h3{font-size:17px}.id{color:#007366;font-weight:700;font-variant-numeric:tabular-nums}small,.sub,.muted{color:#576d76;font-size:13px}.pos{font-size:14px;color:#516971;font-weight:500;margin-left:10px}.status{font-size:13px;color:#42606b;background:#ecf1f3;border-radius:5px;padding:3px 9px;white-space:nowrap}blockquote{font-size:18px;font-weight:600;line-height:1.65;border-left:3px solid #118674;margin:15px 0;padding:10px 14px;background:#f0f7f6}label{display:flex;gap:11px;border:1px solid #dbe5e6;border-radius:9px;padding:14px;margin-top:11px;cursor:pointer}label:hover:not(.off){border-color:#61afa4}label:has(:checked){border-color:#058274;background:#f0faf6}label.off{background:#f7f9fa;cursor:default}input[type=checkbox]{width:18px;height:18px;flex:none;accent-color:#05766a;margin:4px 0 0}.tag{font-size:12px;font-weight:600;padding:3px 7px;margin-left:9px;border-radius:4px;color:#126557;background:#dcf4e9}.limited{background:#ffefcf;color:#795716}.blocked{background:#e3e9ed;color:#52636d}.cite{font-weight:600;display:block;margin:4px 0 3px}.desc{font-size:14px;display:block;margin:6px 0 0}.dim{font-size:13px;color:#566a74;display:block}.warn{color:#805222;font-size:13px;display:block;margin-top:5px}.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.controls button{font-size:14px}.controls button[aria-pressed=true],.main{background:#066b61;color:white;border-color:#066b61}.main:hover{background:#03574e}progress{width:100%;height:10px;accent-color:#138372}#summary{margin:14px 0;font-size:14px}.row{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #e0e8e9}.actions{display:grid;gap:9px;margin:13px 0}.actions button{width:100%}textarea{font-size:13px;padding:8px;resize:vertical;min-height:85px;width:100%;border-radius:6px;border:1px solid #cedbdd;color:#183c47;background:#f9fbfb}.hint{font-size:13px;color:#546975;line-height:1.7;margin-top:9px}#message{font-size:13px;font-weight:bold;color:#00665e;margin-top:6px}#meta{font-size:13px;margin-top:13px;color:#a8c8cd}.banner{color:#80521c;margin-bottom:12px;font-size:13px}#count{font-size:13px;color:#42606b}strong{color:#185760}@media(max-width:860px){main{display:flex;flex-direction:column;gap:0}aside{position:static;width:100%;order:2}main,header section{padding:17px}article,aside{padding:15px}h1{font-size:26px}blockquote{font-size:16px}.brand{font-size:13px}.pos{display:block;margin:2px 0}.top{flex-wrap:wrap}#items{width:100%}.controls button{padding:6px 11px}}
+.source{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin:6px 0;font-size:13px}.source a{color:#00675e;text-decoration:underline;text-underline-offset:3px}.source a:focus-visible{outline:3px solid #df992b}.source a:hover{color:#003c37}.authors{display:block;font-size:13px;color:#475f69}.paper{min-width:0;flex:1}.cite{font-size:16px;line-height:1.45}.claim{display:block;font-size:14px;border-left:2px solid #8bc3b5;padding-left:9px;margin:8px 0 0;color:#135345}.desc{line-height:1.65}.warn{color:#8c4d10}.off .cite{color:#3f5057}#meta{overflow-wrap:anywhere}#items{min-width:0}.banner{overflow-wrap:anywhere}.status{overflow-wrap:anywhere}@media(max-width:520px){label{padding:12px;gap:8px}.source{flex-direction:column}.cite{font-size:15px}.top{align-items:flex-start}}
 </style>
 </head>
 <body>
-<header><section><div class="top"><div class="brand">citation-Endnote-skill</div><span id="demo" hidden>示例稿 · 文献与数据均为虚构</span></div>
-<h1>逐句选择参考文献</h1><p>同一句可以勾选多篇。证据不合适时，可跳过或换一批。未选择的原句保持不变。</p><div id="meta"></div></section></header>
+<header><section><div class="top"><div class="brand">citation-Endnote-skill</div><span id="demo" hidden>选文演示 · 不写入 Word</span></div>
+<h1>逐句选择参考文献</h1><p>先核对原文，再勾选对应的文献。每句可以选多篇，也可以跳过或换一批。</p><div id="meta"></div></section></header>
 <main><div id="items"></div>
 <aside><div class="top"><h2>我的选择</h2><span id="count"></span></div><progress id="bar" max="1" value="0"></progress>
 <div id="summary"></div><h3>返回选择结果</h3><p class="hint">复制下方内容发回原对话，或下载选择文件后将它附在回复中。只会处理明确选中的位置。</p>
 <textarea aria-label="选择结果" id="result" readonly></textarea><div class="actions"><button class="main" id="copy" disabled>复制选择结果</button><button id="save" disabled>下载选择文件 · JSON</button></div>
-<div id="message" role="status" aria-live="polite"></div><p class="hint">本页离线运行，勾选不会修改 Word 或文献库。关闭或刷新前请保存选择。</p></aside></main>
+<div id="message" role="status" aria-live="polite"></div><p class="hint">本页离线运行。点击 DOI 或原文链接会联网打开来源。关闭或刷新前请保存选择。</p></aside></main>
 <script id="data" type="application/json">__POOL_JSON__</script>
 <script>
 "use strict";
 const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent), choices={}, controls={};
 const el=(node,tag,text='',css='')=>{const x=document.createElement(tag);x.className=css;x.textContent=text;node.append(x);return x};
-$('meta').textContent=[data.document,data.version,data.library,data.style].join('   ·   ');
+$('meta').textContent=[data.document,data.version,data.library,data.style,...(data.demo?[]:[data.metadata])].join('   ·   ');
 $('demo').hidden=!data.demo;
+function link(parent,url,caption){
+ try{
+  const u=new URL(url);
+  if(u.protocol!=='https:'||u.username||u.password)return;
+  const a=el(parent,'a',caption);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';
+  a.onclick=event=>event.stopPropagation();
+ }catch{}
+}
 function labelFor(value){return Array.isArray(value)?value.join('、'):value==='skip'?'跳过':value==='search'?'换一批':'待选'}
 function render(){
  let done=0,total=0,lines=[];$('summary').replaceChildren();$('message').textContent='';
@@ -46,14 +55,27 @@ for(const c of data.claims){
  el(title,'span',c.id,'id');el(title,'span',c.anchor,'pos');
  const ui=controls[c.id]={boxes:[],buttons:[],badge:el(top,'span','待选','status')};
  el(root,'blockquote',c.sentence);
- for(const r of c.existing)el(root,'p','已引用并保留  ·  '+r+'  '+data.references[r].citation,'banner');
- if(!c.candidates.some(x=>!x.blocked))el(root,'p','暂无可以直接选用的文献。可换一批，或在对话中指定其他篇目。','banner');
+ for(const id of c.existing){
+  const ref=data.references[id];
+  el(root,'p','保留已有引文 · '+id+'　'+ref.citation+(ref.issue_reason?'　待核对 · '+ref.issue_reason:''),'banner');
+ }
+ if(!c.candidates.some(x=>!x.blocked))el(root,'p','暂无可选文献。可换一批，或在对话中指定其他篇目。','banner');
  for(const a of c.candidates){
   const r=data.references[a.ref],card=el(root,'label','',a.blocked?'off':''),box=el(card,'input');box.type='checkbox';box.value=a.ref;box.disabled=!!a.blocked;box.id=c.id+'-'+a.ref;
-  const body=el(card,'span');el(body,'span',a.ref,'id');el(body,'span',a.support,'tag '+(a.blocked?'blocked':a.support==='直接支撑'?'':'limited'));
-  el(body,'span',r.citation,'cite');el(body,'span',r.identifier,'dim');el(body,'span',a.access+'  ·  '+a.location,'dim');
-  el(body,'span',a.finding,'desc');el(body,'span','证据边界　'+a.boundary,'dim');
-  if(a.target!==c.sentence)el(body,'span','拟引用片段　'+a.target,'desc');
+  const body=el(card,'span','','paper');el(body,'span',a.ref,'id');el(body,'span',a.support,'tag '+(a.blocked?'blocked':a.support==='直接支撑'?'':'limited'));
+  el(body,'span',r.title||r.citation,'cite');
+  if(Array.isArray(r.authors))el(body,'span',r.authors.join(', '),'authors');
+  const serial=(r.volume||'')+(r.issue?'('+r.issue+')':'');
+  el(body,'span',[r.journal,r.year,serial,r.pages].filter(Boolean).join(' · '),'dim');
+  const sources=el(body,'span','','source');
+  if(/^10\.[0-9]{4,9}\//.test(r.identifier))link(sources,'https://doi.org/'+r.identifier,'DOI '+r.identifier);
+  else if(/^PMID:[0-9]+$/.test(r.identifier))link(sources,'https://pubmed.ncbi.nlm.nih.gov/'+r.identifier.slice(5)+'/',r.identifier);
+  else el(sources,'span',r.identifier,'dim');
+  if(r.full_text)link(sources,r.full_text,'查看原文 ↗');
+  if(!r.issue_reason)el(sources,'span','题录核对 '+r.verified_on,'dim');
+  el(body,'span',[a.access,a.location,a.reviewed_on?'证据复核 '+a.reviewed_on:''].filter(Boolean).join('  ·  '),'dim');
+  el(body,'span',a.finding,'desc');el(body,'span','适用范围　'+a.boundary,'dim');
+  if(a.target!==c.sentence)el(body,'span','引用位置　'+a.target,'claim');
   if(a.blocked)el(body,'span',a.blocked,'warn');
   ui.boxes.push(box);box.onchange=()=>{const arr=ui.boxes.filter(b=>b.checked&&!b.disabled).map(b=>b.value);if(arr.length)choices[c.id]=arr;else delete choices[c.id];render()};
  }
