@@ -13,3 +13,5 @@
 !/references/workflow.md
 !/scripts/citation_picker.py
 !/tests/test_picker.py
+!/scripts/metadata_check.py
+!/tests/test_metadata.py
